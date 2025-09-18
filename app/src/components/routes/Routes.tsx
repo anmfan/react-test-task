@@ -11,8 +11,8 @@ const Routes = () => {
                 <Route path="/" element={<Layout/>}>
                     <Route index element={<Products/>}/>
                     <Route path={ROUTES_ENDPOINTS.PRODUCT} element={<Product/>} />
+                    <Route path={ROUTES_ENDPOINTS.NOT_FOUND} element={<NotFound/>} />
                 </Route>
-                <Route path={ROUTES_ENDPOINTS.NOT_FOUND} element={<NotFound/>} />
             </PageRoutes>
         </BrowserRouter>
     );
