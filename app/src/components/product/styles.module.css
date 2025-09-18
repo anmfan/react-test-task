@@ -1,0 +1,93 @@
+.productPage {
+    padding: 40px 20px 20px 10px;
+    font-family: Arial, sans-serif;
+}
+
+.productTitle {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.productContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+
+.mainImage > img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.productInfo {
+    flex: 1;
+}
+
+.productDescription {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #555;
+}
+
+.productPrice {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.colorSelector p,
+.sizeSelector p {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.colors {
+    display: flex;
+    gap: 10px;
+}
+
+.colorCircle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
+
+.sizes {
+    display: flex;
+    gap: 10px;
+}
+
+.sizeButton {
+    padding: 8px 16px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: 0.2s;
+    color: white;
+
+    &:hover {
+        background-color: #fff;
+        color: black;
+    }
+}
+
+.addToCart {
+    margin-top: 20px;
+    padding: 12px 20px;
+    font-size: 16px;
+    background: #0070f3;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+
+    &:hover {
+        background: #005bb5;
+    }
+}

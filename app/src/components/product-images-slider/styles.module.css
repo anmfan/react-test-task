@@ -1,0 +1,22 @@
+.sliderWrapper {
+    display: flex;
+    width: 300px;
+    aspect-ratio: 1/1;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+
+    & > img {
+        flex: 1 0 100%;
+        object-fit: cover;
+        scroll-snap-align: start;
+    }
+}
+
+.sliderNav {
+    display: flex;
+    aspect-ratio: 16/9;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
