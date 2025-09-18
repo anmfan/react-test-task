@@ -10,11 +10,6 @@ const ProductImagesSlider = ({ selectedColor }: {selectedColor: IProductColors |
                     <img key={image} id={"slide" + image} src={image} alt="изображение товара"/>
                 ))}
             </div>
-            <div className={sliderStyles.sliderNav}>
-                {selectedColor?.images.map(image => (
-                    <div key={image} id={"slide" + image} />
-                ))}
-            </div>
         </div>
     );
 };

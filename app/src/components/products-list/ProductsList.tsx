@@ -11,7 +11,7 @@ const ProductsList = ({ products }: IProductsListProps) => {
 
                 return (
                     <Link key={product.id} to={ROUTES_ENDPOINTS.getProduct(product.id)}>
-                        <div className={styles.productCard}>
+                        <article className={styles.productCard}>
                             {firstColor.images[0] && (
                                 <img
                                     src={firstColor.images[0]}
@@ -27,7 +27,7 @@ const ProductsList = ({ products }: IProductsListProps) => {
                             <p className={styles.productPrice}>
                                 {firstColor?.price + " ₽" || "Цена не указана"}
                             </p>
-                        </div>
+                        </article>
                     </Link>
                 )
             })}
