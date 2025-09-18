@@ -7,25 +7,25 @@ const ProductsList = ({ products }: IProductsListProps) => {
     return (
         <div className={styles.productsFlex}>
             {products.map(product => {
-                const firstColor = product.colors[0]
+                const { description, images, price } = product.colors[0]
 
                 return (
                     <Link key={product.id} to={ROUTES_ENDPOINTS.getProduct(product.id)}>
                         <article className={styles.productCard}>
-                            {firstColor.images[0] && (
+                            {images[0] && (
                                 <img
-                                    src={firstColor.images[0]}
-                                    alt={firstColor.description}
+                                    src={images[0]}
+                                    alt={description}
                                     className={styles.productImage}
                                 />
                             )}
 
                             <h3 className={styles.productTitle}>
-                                {firstColor.description || "Без описания"}
+                                {description || "Без описания"}
                             </h3>
 
                             <p className={styles.productPrice}>
-                                {firstColor?.price + " ₽" || "Цена не указана"}
+                                {price + " ₽" || "Цена не указана"}
                             </p>
                         </article>
                     </Link>
