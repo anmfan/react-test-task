@@ -13,12 +13,11 @@ const ProductSizes = ({ sizesIsExist, sizes, selectedColor }: IProductSizesProps
     return (
         sizesIsExist
             ? <span className={styles.sizeButton}>Нет размеров</span>
-            : (sizes.map(size => {
-                    return (
-                        selectedColor?.sizes.includes(size.id)
-                            ? <span key={size.id} className={styles.sizeButton}>{size.label}</span>
-                            : null
-                    )})
+            : (sizes.map(size => (
+                    selectedColor?.sizes.includes(size.id)
+                        ? <span key={size.id} className={styles.sizeButton}>{size.label}</span>
+                        : null
+                ))
             )
     );
 };

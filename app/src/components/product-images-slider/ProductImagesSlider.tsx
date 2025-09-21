@@ -7,7 +7,7 @@ const ProductImagesSlider = ({ selectedColor }: {selectedColor: IProductColors |
         <div className={styles.imageGallery}>
             <div className={sliderStyles.sliderWrapper}>
                 {selectedColor?.images.map(image => (
-                    <img key={image} id={"slide" + image} src={image} alt="изображение товара"/>
+                    <img key={image} src={image} alt="изображение товара"/>
                 ))}
             </div>
         </div>

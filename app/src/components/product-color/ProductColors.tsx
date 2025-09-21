@@ -9,7 +9,6 @@ interface IProductColorsProps {
 }
 
 const ProductColors = memo(({colors, handleSetSelectorColor}: IProductColorsProps) => {
-    console.log("render")
     return (
         colors.map(color => (
             <button onClick={() => handleSetSelectorColor(color)} key={color.id}  type="button">
